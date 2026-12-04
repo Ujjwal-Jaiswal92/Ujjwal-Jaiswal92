@@ -30,22 +30,4 @@ I'm a Bachelor of Engineering in Information Technology (BEIT) student at NCIT, 
 
 
 
-## 🎯 My Philosophy
 
-> Learn deeply. Build consistently. Improve every day.
-
-I don't need to know everything today. I just need to keep learning, keep building and become better than I was yesterday.
-
----
-
-<div align="center">
-
-### `Consistency > Motivation`
-
-**Thanks for visiting my profile!** ⭐
-
-<a href="https://github.com/Ujjwal-Jaiswal92">
-  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github" alt="Explore my repositories"/>
-</a>
-
-</div>
