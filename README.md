@@ -28,36 +28,6 @@ I'm a Bachelor of Engineering in Information Technology (BEIT) student at NCIT, 
   <img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,mysql,php,html,css,js,git,github,vscode&theme=dark" alt="Technologies and tools"/>
 </p>
 
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-svg.vercel.app/api/profile?username=Ujjwal-Jaiswal92&mode=cyberpunk&theme=dark" alt="Ujjwal's GitHub achievements"/>
-</p>
-
-## 📊 GitHub Analytics
-
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<p align="center">
-  <img
-    src="https://ghstats.dev/api/card?username=Ujjwal-Jaiswal92&theme=tokyonight"
-    alt="GitHub Profile Statistics"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://ghstats.dev/api/langs?username=Ujjwal-Jaiswal92&theme=tokyonight&layout=compact"
-    alt="Most Used Programming Languages"
-  />
-</p>
-
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ujjwal-Jaiswal92&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</p>
-
 
 
 ## 🎯 My Philosophy
